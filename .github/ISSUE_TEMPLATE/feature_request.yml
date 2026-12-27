@@ -1,0 +1,49 @@
+name: Nueva funcionalidad o mejora
+description: Propón una idea para MemoryVault
+title: "[Mejora]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe la necesidad antes que la solución. Recuerda que el proyecto es una app local de escritorio y que nunca borra datos en la nube.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema o necesidad
+      description: ¿Qué te falta o qué te resulta incómodo hoy?
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+      description: ¿Cómo te gustaría que funcionara?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Acceso / vault
+        - Registros
+        - Sincronización con la nube
+        - Marcadores
+        - Interfaz
+        - Documentación / pruebas
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+      description: Otras opciones que hayas pensado y por qué no te convencen.
+  - type: checkboxes
+    id: reglas
+    attributes:
+      label: Criterios del proyecto
+      options:
+        - label: La propuesta respeta que la sincronización solo crea o actualiza y nunca borra la base remota.
+          required: true
