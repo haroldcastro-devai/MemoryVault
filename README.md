@@ -4,6 +4,16 @@ MemoryVault es una aplicación de escritorio para Windows que reúne credenciale
 
 La base SQLite se mantiene en memoria mientras la aplicación está abierta y solo se guarda en disco como un blob cifrado con AES-256-GCM. De forma opcional, MemoryVault puede respaldar ese mismo archivo en Google Drive, Microsoft OneDrive o WebDAV.
 
+## Capturas
+
+| Registros | Marcadores |
+|---|---|
+| ![Pestaña Registros de MemoryVault](docs/capturas/registros.png) | ![Pestaña Marcadores de MemoryVault](docs/capturas/marcadores.png) |
+
+![Diálogo para importar marcadores de un navegador o perfil](docs/capturas/importar.png)
+
+*Capturas tomadas con un vault de ejemplo y datos genéricos.*
+
 ## Qué incluye
 
 - **Usuario único**: se registra en el primer acceso con usuario, nombre visible y contraseña maestra (mínimo 8 caracteres).
