@@ -1,0 +1,26 @@
+# Compilacion y artefactos
+build/
+dist/
+*.spec
+*.exe
+*.exe.old*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Datos sensibles del vault: NUNCA versionar
+vault.bin
+vault_*.bin
+backups/
+sync_config.json
+*.db
+*.db-wal
+*.db-shm
+*.sql
